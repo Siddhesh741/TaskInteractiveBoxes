@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Task BOGO</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="page-container">
+      <header class="page-header">
+        <h1>YAY! It's BOGO</h1>
+      </header>
+
+      <main class="main-content">
+        <!-- Product Option 1 -->
+        <div class="product-card" id="product-1">
+          <div class="card-header" onclick="expandProductCard(1)">
+            <div class="selection-area">
+              <div class="circle-checkbox" id="check-1"></div>
+              <div class="product-info">
+                <h3>1 Unit</h3>
+                <div class="discount-badge">10% OFF</div>
+              </div>
+            </div>
+            <div class="price-comparison">
+              <span class="original-price">$24.00 USD</span>
+              <span class="discounted-price">$10.00 USD</span>
+            </div>
+          </div>
+
+          <div class="card-details" id="details-1">
+            <div class="options-container">
+              <div class="option-row">
+                <div class="option-label">Size</div>
+                <div
+                  class="custom-dropdown"
+                  onclick="event.stopPropagation(); toggleDropdown('size-dropdown-1')"
+                >
+                  <span class="dropdown-selected">S</span>
+                  <div class="dropdown-options" id="size-dropdown-1">
+                    <div
+                      class="option-item"
+                      onclick="selectOption('size-1', 'S')"
+                    >
+                      S
+                    </div>
+                    <div
+                      class="option-item"
+                      onclick="selectOption('size-1', 'M')"
+                    >
+                      M
+                    </div>
+                    <div
+                      class="option-item"
+                      onclick="selectOption('size-1', 'L')"
+                    >
+                      L
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="option-row">
+                <div class="option-label">Colour</div>
+                <div
+                  class="custom-dropdown"
+                  onclick="event.stopPropagation(); toggleDropdown('color-dropdown-1')"
+                >
+                  <span class="dropdown-selected">C</span>
+                  <div class="dropdown-options" id="color-dropdown-1">
+                    <div
+                      class="option-item"
+                      onclick="selectOption('color-1', 'Black')"
+                    >
+                      Black
+                    </div>
+                    <div
+                      class="option-item"
+                      onclick="selectOption('color-1', 'Blue')"
+                    >
+                      Blue
+                    </div>
+                    <div
+                      class="option-item"
+                      onclick="selectOption('color-1', 'Green')"
+                    >
+                      Green
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product Option 2  -->
+        <div class="product-card active" id="product-2">
+          <div class="popular-tag">MOST POPULAR</div>
+          <div class="card-header" onclick="expandProductCard(2)">
+            <div class="selection-area">
+              <div class="circle-checkbox checked" id="check-2"></div>
+              <div class="product-info">
+                <h3>2 Pair</h3>
+                <div class="discount-badge">20% OFF</div>
+              </div>
+            </div>
+            <div class="price-comparison">
+              <span class="original-price">$18.00 USD</span>
+              <span class="discounted-price">$24.00 USD</span>
+            </div>
+          </div>
+
+          <div class="card-details show" id="details-2">
+            <div class="options-container">
+              <div class="product-variation">
+                <h4>#1</h4>
+                <div class="option-row">
+                  <div class="option-label">Size</div>
+                  <div
+                    class="custom-dropdown"
+                    onclick="event.stopPropagation(); toggleDropdown('size-dropdown-2-1')"
+                  >
+                    <span class="dropdown-selected">S</span>
+                    <div class="dropdown-options" id="size-dropdown-2-1">
+                      <div
+                        class="option-item"
+                        onclick="selectOption('size-2-1', 'S')"
+                      >
+                        S
+                      </div>
+                      <div
+                        class="option-item"
+                        onclick="selectOption('size-2-1', 'M')"
+                      >
+                        M
+                      </div>
+                      <div
+                        class="option-item"
+                        onclick="selectOption('size-2-1', 'L')"
+                      >
+                        L
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="option-row">
+                  <div class="option-label">Colour</div>
+                  <div
+                    class="custom-dropdown"
+                    onclick="event.stopPropagation(); toggleDropdown('color-dropdown-2-1')"
+                  >
+                    <span class="dropdown-selected">Black</span>
+                    <div class="dropdown-options" id="color-dropdown-2-1">
+                      <div
+                        class="option-item"
+                        onclick="selectOption('color-2-1', 'Black')"
+                      >
+                        Black
+                      </div>
+                      <div
+                        class="option-item"
+                        onclick="selectOption('color-2-1', 'Blue')"
+                      >
+                        Blue
+                      </div>
+                      <div
+                        class="option-item"
+                        onclick="selectOption('color-2-1', 'Green')"
+                      >
+                        Green
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="product-variation">
+                <h4>#2</h4>
+                <div class="option-row">
+                  <div class="option-label">Size</div>
+                  <div
+                    class="custom-dropdown"
+                    onclick="event.stopPropagation(); toggleDropdown('size-dropdown-2-2')"
+                  >
+                    <span class="dropdown-selected">S</span>
+                    <div class="dropdown-options" id="size-dropdown-2-2">
+                      <div
+                        class="option-item"
+                        onclick="selectOption('size-2-2', 'S')"
+                      >
+                        S
+                      </div>
+                      <div
+                        class="option-item"
+                        onclick="selectOption('size-2-2', 'M')"
+                      >
+                        M
+                      </div>
+                      <div
+                        class="option-item"
+                        onclick="selectOption('size-2-2', 'L')"
+                      >
+                        L
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="option-row">
+                  <div class="option-label">Colour</div>
+                  <div
+                    class="custom-dropdown"
+                    onclick="event.stopPropagation(); toggleDropdown('color-dropdown-2-2')"
+                  >
+                    <span class="dropdown-selected">Colour</span>
+                    <div class="dropdown-options" id="color-dropdown-2-2">
+                      <div
+                        class="option-item"
+                        onclick="selectOption('color-2-2', 'Black')"
+                      >
+                        Black
+                      </div>
+                      <div
+                        class="option-item"
+                        onclick="selectOption('color-2-2', 'Blue')"
+                      >
+                        Blue
+                      </div>
+                      <div
+                        class="option-item"
+                        onclick="selectOption('color-2-2', 'Green')"
+                      >
+                        Green
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product Option 3 -->
+        <div class="product-card" id="product-3">
+          <div class="card-header" onclick="expandProductCard(3)">
+            <div class="selection-area">
+              <div class="circle-checkbox" id="check-3"></div>
+              <div class="product-info">
+                <h3>3 Pair</h3>
+                <div class="discount-badge">30% OFF</div>
+              </div>
+            </div>
+            <div class="price-comparison">
+              <span class="original-price">$24.00 USD</span>
+              <span class="discounted-price">$24.00 USD</span>
+            </div>
+          </div>
+
+          <div class="card-details" id="details-3">
+            <div class="options-container">
+              <div class="product-variation">
+                <h4>#1</h4>
+                <div class="option-row">
+                  <div class="option-label">Size</div>
+                  <div
+                    class="custom-dropdown"
+                    onclick="event.stopPropagation(); toggleDropdown('size-dropdown-3-1')"
+                  >
+                    <span class="dropdown-selected">S</span>
+                    <div class="dropdown-options" id="size-dropdown-3-1">
+                      <div
+                        class="option-item"
+                        onclick="selectOption('size-3-1', 'S')"
+                      >
+                        S
+                      </div>
+                      <div
+                        class="option-item"
+                        onclick="selectOption('size-3-1', 'M')"
+                      >
+                        M
+                      </div>
+                      <div
+                        class="option-item"
+                        onclick="selectOption('size-3-1', 'L')"
+                      >
+                        L
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="option-row">
+                  <div class="option-label">Colour</div>
+                  <div
+                    class="custom-dropdown"
+                    onclick="event.stopPropagation(); toggleDropdown('color-dropdown-3-1')"
+                  >
+                    <span class="dropdown-selected">C</span>
+                    <div class="dropdown-options" id="color-dropdown-3-1">
+                      <div
+                        class="option-item"
+                        onclick="selectOption('color-3-1', 'Black')"
+                      >
+                        Black
+                      </div>
+                      <div
+                        class="option-item"
+                        onclick="selectOption('color-3-1', 'Blue')"
+                      >
+                        Blue
+                      </div>
+                      <div
+                        class="option-item"
+                        onclick="selectOption('color-3-1', 'Green')"
+                      >
+                        Green
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="product-variation">
+                <h4>#2</h4>
+                <div class="option-row">
+                  <div class="option-label">Size</div>
+                  <div
+                    class="custom-dropdown"
+                    onclick="event.stopPropagation(); toggleDropdown('size-dropdown-3-2')"
+                  >
+                    <span class="dropdown-selected">S</span>
+                    <div class="dropdown-options" id="size-dropdown-3-2">
+                      <div
+                        class="option-item"
+                        onclick="selectOption('size-3-2', 'S')"
+                      >
+                        S
+                      </div>
+                      <div
+                        class="option-item"
+                        onclick="selectOption('size-3-2', 'M')"
+                      >
+                        M
+                      </div>
+                      <div
+                        class="option-item"
+                        onclick="selectOption('size-3-2', 'L')"
+                      >
+                        L
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="option-row">
+                  <div class="option-label">Colour</div>
+                  <div
+                    class="custom-dropdown"
+                    onclick="event.stopPropagation(); toggleDropdown('color-dropdown-3-2')"
+                  >
+                    <span class="dropdown-selected"> C</span>
+                    <div class="dropdown-options" id="color-dropdown-3-2">
+                      <div
+                        class="option-item"
+                        onclick="selectOption('color-3-2', 'Black')"
+                      >
+                        Black
+                      </div>
+                      <div
+                        class="option-item"
+                        onclick="selectOption('color-3-2', 'Blue')"
+                      >
+                        Blue
+                      </div>
+                      <div
+                        class="option-item"
+                        onclick="selectOption('color-3-2', 'Green')"
+                      >
+                        Green
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="product-variation">
+                <h4>#3</h4>
+                <div class="option-row">
+                  <div class="option-label">Size</div>
+                  <div
+                    class="custom-dropdown"
+                    onclick="event.stopPropagation(); toggleDropdown('size-dropdown-3-3')"
+                  >
+                    <span class="dropdown-selected">S</span>
+                    <div class="dropdown-options" id="size-dropdown-3-3">
+                      <div
+                        class="option-item"
+                        onclick="selectOption('size-3-3', 'S')"
+                      >
+                        S
+                      </div>
+                      <div
+                        class="option-item"
+                        onclick="selectOption('size-3-3', 'M')"
+                      >
+                        M
+                      </div>
+                      <div
+                        class="option-item"
+                        onclick="selectOption('size-3-3', 'L')"
+                      >
+                        L
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="option-row">
+                  <div class="option-label">Colour</div>
+                  <div
+                    class="custom-dropdown"
+                    onclick="event.stopPropagation(); toggleDropdown('color-dropdown-3-3')"
+                  >
+                    <span class="dropdown-selected">C</span>
+                    <div class="dropdown-options" id="color-dropdown-3-3">
+                      <div
+                        class="option-item"
+                        onclick="selectOption('color-3-3', 'Black')"
+                      >
+                        Black
+                      </div>
+                      <div
+                        class="option-item"
+                        onclick="selectOption('color-3-3', 'Blue')"
+                      >
+                        Blue
+                      </div>
+                      <div
+                        class="option-item"
+                        onclick="selectOption('color-3-3', 'Green')"
+                      >
+                        Green
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- <div class="free"> -->
+
+        <div class="total-price">
+          <div class="free">Free Delivery</div>
+          <div class="total">Total:$24.00 USD</div>
+        </div>
+
+        <button class="add-to-cart-btn">+ Add to Cart</button>
+      </main>
+
+      <footer class="page-footer">
+        <p>© Powered by Pumper</p>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
